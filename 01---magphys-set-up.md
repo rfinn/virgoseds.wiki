@@ -26,11 +26,17 @@ export magphys="/home/rfinn/software/magphysBC03"
 * [list of filters](https://github.com/rfinn/virgoseds/tree/main/filters)
 
 | Filter |FUV| NUV| g| r| z| W1| W2| W3| W4|
-|--------|--------|------|--|--|--|--|--|--|--|
+|--------|---|----|--|--|--|---|---|---|---|
 | North | 123 | 124 |551 | 552 |553 |280 |281 |282 |414  |
 | South | 123 | 124 |426 | 427|429 |280 |281 |282 |414  |
 
 # Compiling
+* the Makefile has all the compile details set up.
+* if recompiling, remove *.o
+* then
+```
+make all
+```
 
 # Testing Code
 
