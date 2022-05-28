@@ -42,6 +42,16 @@ export magphys="/home/rfinn/software/magphysBC03"
 make all
 ```
 
+# Building Libraries
+
+* Our sample spans a very limited redshift range (-800 km/s, 3300 km/s).
+* In terms of redshift, this is [-0.00249833,  0.010999  ]
+* If we make a grid with dz=0.0001, then we would need 135 libraries.
+* This is MUCH fewer and therefore this would be much faster than creating a library for each galaxy individually.
+* Computationally, this takes a while.  Therefore, this would be good to run in parallel, with each instance creating a library for one redshift step.
+* This could be a nice task for the array option in slurm.
+* QUESTION: should we use Vcosmic, and not vr?  We want distances?  or do we need the observed redshift to get the correct flux through the filter?  But then the absolute values of mstar and sfr will almost surely be wrong.
+
 # Testing Code
 
 # Issues
