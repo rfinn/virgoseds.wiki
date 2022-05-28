@@ -26,8 +26,8 @@ export magphys="/home/rfinn/software/magphysBC03"
 
 | Filter |FUV| NUV| g| r| i| W1| W2| W3| W4|
 |--------|--------|------|--|--|--|--|--|--|--|
-| North |
-| South |
+| North | | | | | | | | | | |
+| South | | | | | | | | | | |
 
 # Compiling
 
