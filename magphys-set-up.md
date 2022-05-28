@@ -1,12 +1,40 @@
 # Installing Code
 * Using original, with BC03 stellar libraries
-* 
+* downloaded code from [here](https://www.dropbox.com/s/ld73iy1vhpn0wtr/magphys.tar.gz?dl=0)
+* unpacked into ~/software/magphysBC03
 
-# Editing Code
+# Environment Variables
+* the fortran programs and shell scripts depend on several environment variables.
+* the scripts that come with the software (the 07 stellar libraries) are written in tcsh.
+* I adapted them to bash.
+
+
+* You need to first define the environment variable magphys to point to the software directory.  I added the following line in my .bashrc file
+```
+export magphys="/home/rfinn/software/magphysBC03"
+```
+
+* the .magphys_bashrc sets the remaining variables (add once file is uploaded)
+
+```
+
+```
 
 # Updated Filter Files
 
-# Environment Variables
+* we are running magphys on photometry from the Legacy Survey.  The filters for the northern region were not in magphys, so we requested that these be added (add FILTER.RES and filters.log to repository).
+
+| Filter | North | South |
+|--------|--------|------|
+|FUV| | | 
+|NUV| | |
+|g| | |
+|r| | |
+|i| | |
+|W1| | |
+|W2| | |
+|W3|| |
+|W4| | |
 
 # Compiling
 
