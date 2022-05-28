@@ -24,17 +24,10 @@ export magphys="/home/rfinn/software/magphysBC03"
 
 * we are running magphys on photometry from the Legacy Survey.  The filters for the northern region were not in magphys, so we requested that these be added (add FILTER.RES and filters.log to repository).
 
-| Filter | North | South |
-|--------|--------|------|
-|FUV| | | 
-|NUV| | |
-|g| | |
-|r| | |
-|i| | |
-|W1| | |
-|W2| | |
-|W3|| |
-|W4| | |
+| Filter |FUV| NUV| g| r| i| W1| W2| W3| W4|
+|--------|--------|------|--|--|--|--|--|--|--|
+| North |
+| South |
 
 # Compiling
 
