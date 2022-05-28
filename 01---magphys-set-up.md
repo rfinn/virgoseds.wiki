@@ -1,6 +1,8 @@
-# Installing Code
+# References to Read Before Starting
 * [magphys readme](http://www.iap.fr/magphys/ewExternalFiles/readme.pdf)
 * we are making use of WISE photometry, so the appropriate reference is [da Cunha, Charlot & Elbaz (2008, MNRAS 388, 1595).](https://ui.adsabs.harvard.edu/abs/2008MNRAS.388.1595D/abstract)
+
+# Installing Code
 * Using original, with BC03 stellar libraries
 * downloaded code from [here](https://www.dropbox.com/s/ld73iy1vhpn0wtr/magphys.tar.gz?dl=0)
 * unpacked into ~/software/magphysBC03
