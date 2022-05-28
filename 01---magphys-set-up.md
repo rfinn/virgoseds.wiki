@@ -1,4 +1,5 @@
 # Installing Code
+* [magphys readme](http://www.iap.fr/magphys/ewExternalFiles/readme.pdf)
 * Using original, with BC03 stellar libraries
 * downloaded code from [here](https://www.dropbox.com/s/ld73iy1vhpn0wtr/magphys.tar.gz?dl=0)
 * unpacked into ~/software/magphysBC03
