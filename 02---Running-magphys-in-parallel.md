@@ -1,14 +1,26 @@
 # Installing on Siena's HPC
 
 # setting up files
+The data files are in 
 
-# Launch sequence
+```
+/home/siena.edu/rfinn/research/Virgo/magphysParallel
+```
+This includes the filter files and the files with photometry:
+* legacyFiltersN.dat
+* legacyFiltersS.dat
+* magphysInputN.dat
+* magphysInputN.dat
 
+To set up the files for each individual galaxy:
 ```
 cd ~/research/Virgo/magphysParallel
 source $magphys/.magphys_bashrc
 python ~/github/virgoseds/python/setupLegacyParallel.py 
 ```
+
+
+# scripts for using slurm's array option
 
 then create the bash file to submit
 
@@ -18,7 +30,16 @@ python ~/github/virgoseds/python/make_sbatch_array_files.py
 
 ```
 
+You can check on the process of the jobs using 
 
+```
+squeue
+```
 
-# scripts for using slurm's array option
+And  cancel the job if needed using
+
+```
+scancel
+```
+
 
