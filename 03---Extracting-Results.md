@@ -1,6 +1,29 @@
 # rsync results from grawp
 
+```
+cd research/Virgo/magphys/magphysParallelGrawp/
+mkdir output-"variation" # e.g. legacy-extinction
+rsync -av grawp:research/Virgo/magphysParallel/ouptput/* .
+```
 # run script to extract results 
+```
+python python/gatherMagphys.py --help
+usage: gatherMagphys.py [-h] [--plot] [--magdir MAGDIR]
+
+Gather output from magphys.
+
+optional arguments:
+  -h, --help       show this help message and exit
+  --plot           make plots of SED and pdf histograms. This increases the
+                   execution time A LOT!!! Default is false.
+  --magdir MAGDIR  directory to grab the magphys results from. the default is
+                   HOMEDIR+research/Virgo/maphys/magphysParallelGrawp/output/
+
+```
+
+I usually run this a bunch of times while the results are coming in WITHOUT the plot flag.  Once the run is finished, I run this again with the --plot option.  This takes a while to generate the plots for all of the galaxies, so be patient.
 
 # visualizing the results
 
+```
+```
