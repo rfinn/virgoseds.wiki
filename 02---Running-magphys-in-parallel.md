@@ -1,4 +1,8 @@
-# Installing on Siena's HPC
+# Creating magphys input from John's photometry file
+
+```
+legacy2magphys.py
+```
 
 # setting up files
 The data files are in 
