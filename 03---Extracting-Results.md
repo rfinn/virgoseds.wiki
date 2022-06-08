@@ -24,10 +24,14 @@ optional arguments:
 
 I usually run this a bunch of times while the results are coming in WITHOUT the plot flag.  
 
+```
+python python/gatherMagphys.py --magdir research/Virgo/magphys/magphysParallelGrawp/output-legacy-extinction/
+```
+
 # visualizing the results
 Once the run is finished, I run `gatherMagphys.py` again with the `--plot` option.  This takes a while to generate the plots for all of the galaxies, so be patient.
 
 
 ```
-python ~/github/virgoseds/python/gatherMagphys.py --plot
+python ~/github/virgoseds/python/gatherMagphys.py --plot --magdir research/Virgo/magphys/magphysParallelGrawp/output-legacy-extinction/
 ```
