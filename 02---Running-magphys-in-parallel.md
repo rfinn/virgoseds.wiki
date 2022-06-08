@@ -19,6 +19,7 @@ source $magphys/.magphys_bashrc
 python ~/github/virgoseds/python/setupLegacyParallel.py 
 ```
 
+There should now be an output directory with a subfolder for each galaxy.
 
 # scripts for using slurm's array option
 
