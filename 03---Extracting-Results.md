@@ -29,4 +29,5 @@ Once the run is finished, I run `gatherMagphys.py` again with the `--plot` optio
 
 
 ```
+python ~/github/virgoseds/python/gatherMagphys.py --plot
 ```
