@@ -3,6 +3,7 @@
 ```
 cd research/Virgo/magphys/magphysParallelGrawp/
 mkdir output-"variation" # e.g. legacy-extinction
+cd output-legacy-extinction
 rsync -av grawp:research/Virgo/magphysParallel/ouptput/* .
 ```
 # run script to extract results 
@@ -21,9 +22,11 @@ optional arguments:
 
 ```
 
-I usually run this a bunch of times while the results are coming in WITHOUT the plot flag.  Once the run is finished, I run this again with the --plot option.  This takes a while to generate the plots for all of the galaxies, so be patient.
+I usually run this a bunch of times while the results are coming in WITHOUT the plot flag.  
 
 # visualizing the results
+Once the run is finished, I run `gatherMagphys.py` again with the `--plot` option.  This takes a while to generate the plots for all of the galaxies, so be patient.
+
 
 ```
 ```
