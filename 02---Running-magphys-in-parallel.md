@@ -4,6 +4,13 @@
 legacy2magphys.py
 ```
 
+Going to run magphys on 3 different versions of the files:
+- no extinction correction
+- legacy extinction correction
+- salim extinction correction (mainly differs in treatment of galex fluxes)
+
+
+
 # setting up files
 The data files are in 
 
