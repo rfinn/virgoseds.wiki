@@ -170,21 +170,24 @@ then create the bash file to submit
 
 python ~/github/virgoseds/python/make_sbatch_array_files.py --help
 
-usage: make_sbatch_array_files.py [-h] [--ext EXT] [--nozband NOZBAND]
+
+usage: make_sbatch_array_files.py [-h] [--ext EXT] [--nozband] [--submit]
 
 Program to get maphys running
 
 optional arguments:
-  -h, --help         show this help message and exit
-  --ext EXT          extinction correction to apply. 0=None; 1=Legacy Survey;
-                     2=Salim/Leroy. The main difference between 1 and 2 is how
-                     the GALEX fluxes are handled. See Leroy+2019 and
-                     Salim+2016 for more details.
-  --nozband NOZBAND  use z-band in sed fits. usually you will not adjust this.
-                     adding option for testing to see if this is the root of
-                     the systematic difference in magphys results between N
-                     and S samples.
-
+  -h, --help  show this help message and exit
+  --ext EXT   extinction correction to apply. 0=None; 1=Legacy Survey;
+              2=Salim/Leroy. Default is zero. The main difference between 1
+              and 2 is how the GALEX fluxes are handled. See Leroy+2019 and
+              Salim+2016 for more details.
+  --nozband   do not use z-band in sed fits. Default is false. usually you
+              will not adjust this. adding option for testing to see if this
+              is the root of the systematic difference in magphys results
+              between N and S samples.
+  --submit    Set this option to submit the script to slurm. Default is false.
+              You can check output JOB_{scriptid}.sh. If everything looks
+              good, then add submit flag.
 ```
 
 You can check on the process of the jobs using 
