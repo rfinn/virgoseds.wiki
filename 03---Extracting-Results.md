@@ -4,7 +4,7 @@
 cd research/Virgo/magphys/magphysParallelGrawp/
 mkdir output-"variation" # e.g. legacy-extinction
 cd output-legacy-extinction
-rsync -av --exclude '*.lbr' grawp:research/Virgo/magphysParallel/ouptput/* .
+rsync -av --exclude '*.lbr' grawp:research/Virgo/magphysParallel/output/* .
 ```
 # run script to extract results 
 ```
