@@ -94,8 +94,13 @@ This includes two options for the filter files
 The photometry files that we copied over from the laptop contain the data for all the galaxies in one file.  To run magphys in parallel, we will create a directory for each galaxy, and the directory will contain *observations.dat* and *filters.dat* files that contain the photometry and filter info for each galaxy.
 
 
-To set up the files for each individual galaxy:
+To set up the files for each individual galaxy, we first need to load the python module on grawp:
 
+```
+module load Python3
+```
+
+We will then use this program to set up the individual directories:
 ```
 python ~/github/virgoseds/python/setupLegacyParallel.py --help
 
@@ -125,7 +130,7 @@ python ~/github/virgoseds/python/setupLegacyParallel.py
 
 ```
 
-There should now be an *output* directory with a subfolder for each galaxy.
+There should now be an **output** directory with a subfolder for each galaxy.
 
 
 ### Setting up no extinction correction, don't use z-band
