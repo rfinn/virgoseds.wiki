@@ -107,7 +107,8 @@ python ~/github/virgoseds/python/setupLegacyParallel.py --help
 usage: setupLegacyParallel.py [-h] [--ext EXT] [--nozband]
 
 Program to set up directories for individual galaxies. Can then run magphys in
-parallel using make_sbatch_array_files.py.
+parallel using make_sbatch_array_files.py. Run this from
+~/research/Virgo/magphysParallel on grawp
 
 optional arguments:
   -h, --help  show this help message and exit
@@ -119,8 +120,6 @@ optional arguments:
               will not adjust this. adding option for testing to see if this
               is the root of the systematic difference in magphys results
               between N and S samples.
-
-
 ```
 
 ### Setting up no extinction correction, using z-band
@@ -130,7 +129,7 @@ python ~/github/virgoseds/python/setupLegacyParallel.py
 
 ```
 
-There should now be an **output** directory with a subfolder for each galaxy.
+This takes a minute or so to complete.  When finished, there should be an **output** directory with a subfolder for each galaxy.
 
 
 ### Setting up no extinction correction, don't use z-band
@@ -140,7 +139,7 @@ python ~/github/virgoseds/python/setupLegacyParallel.py --nozband
 
 ```
 
-There should now be an *output-nozband* directory with a subfolder for each galaxy.
+When finished (40ish seconds), there should now be an **output-nozband** directory with a subfolder for each galaxy.
 
 
 ### Setting up legacy extinction correction, use z-band
@@ -159,7 +158,7 @@ python ~/github/virgoseds/python/setupLegacyParallel.py --ext 2
 
 ```
 
-There should now be an *output-salimExt* directory with a subfolder for each galaxy.
+There should now be an **output-salimExt** directory with a subfolder for each galaxy.
 
 
 # Run magphys using scripts that employ slurm's array option
