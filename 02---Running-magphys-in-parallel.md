@@ -10,11 +10,13 @@ git pull
 
 # Creating magphys input from John's photometry file
 
-- Going to run magphys on 4 different versions of the files:
+After a bunch of testing that is documented in [this notebook](https://github.com/rfinn/virgoseds/blob/main/notebooks/creating-magphys-input-files.ipynb), we settled on using the fluxes in Aperture 06 as input for magphys.  We are not applying a correction to scale these to a total flux - we will do that post magphys, once we decide on the best approach.
+
+- We are going to run magphys on 4 different versions of the files:
   - no extinction correction
+  - no extinction correction, and no z-band data, to see if offset b/w N and S gets better
   - legacy extinction correction
   - salim extinction correction (mainly differs in treatment of galex fluxes)
-  - no extinction correction, and no z-band data, to see if offset b/w N and S gets better
 
 - Create all the input files on the laptop, and then copy the files to grawp.
 
