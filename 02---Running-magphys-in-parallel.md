@@ -151,7 +151,7 @@ python ~/github/virgoseds/python/setupLegacyParallel.py --ext 1
 
 ```
 
-There should now be an *output-legacyExt* directory with a subfolder for each galaxy.
+There should now be an **output-legacyExt** directory with a subfolder for each galaxy.
 
 ### Setting up S16 extinction correction, use z-band
 
@@ -224,6 +224,8 @@ scancel
 
 
 ## To run magphys on the 3 additional variations
+
+I'm not if I should submit all of these jobs at once, or if I should let the first set complete before launching the second.  I think I will try launching the no extinction run simultaneously, and we can see what happens.  One set takes just under 4 hrs to complete.  
 
 ### No Extinction Correction, no zband data
 ```
