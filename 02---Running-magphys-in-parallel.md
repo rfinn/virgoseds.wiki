@@ -173,7 +173,10 @@ python ~/github/virgoseds/python/make_sbatch_array_files.py --help
 
 usage: make_sbatch_array_files.py [-h] [--ext EXT] [--nozband] [--submit]
 
-Program to get maphys running
+Program to create bash script to run magphys in parallel. This uses the array
+option in slurm so that the processes are associated with the same process id,
+rather than submitting a bunch of individual jobs. The script can be submitted
+by setting the --submit flag.
 
 optional arguments:
   -h, --help  show this help message and exit
@@ -190,6 +193,16 @@ optional arguments:
               good, then add submit flag.
 ```
 
+So to run for the default configuration of no extinction correction, but using the zband data:
+```
+python ~/github/virgoseds/python/make_sbatch_array_files.py 
+```
+
+check the output script.  If it looks ok
+
+```
+python ~/github/virgoseds/python/make_sbatch_array_files.py --submit
+```
 You can check on the process of the jobs using 
 
 ```
@@ -203,10 +216,26 @@ scancel
 ```
 
 
-To run magphys on the 3 additional variations,
+## To run magphys on the 3 additional variations
+
+### No Extinction Correction, no zband data
 ```
 
-python ~/github/virgoseds/python/make_sbatch_array_files.py 
+python ~/github/virgoseds/python/make_sbatch_array_files.py --nozband --submit
+
+```
+
+### Legacy Extinction Correction with zband data
+```
+
+python ~/github/virgoseds/python/make_sbatch_array_files.py --ext 1 --submit
+
+```
+
+### S16 Extinction Correction with zband data
+```
+
+python ~/github/virgoseds/python/make_sbatch_array_files.py --ext 2 --submit
 
 ```
 
