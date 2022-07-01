@@ -227,6 +227,17 @@ scancel
 
 I'm not if I should submit all of these jobs at once, or if I should let the first set complete before launching the second.  I think I will try launching the no extinction run simultaneously, and we can see what happens.  One set takes just under 4 hrs to complete.  
 
+Tried launching the second one and got the error:
+
+```
+rfinn@grawp:~/research/Virgo/magphysParallel/output-nozband> python ~/github/virgoseds/python/make_sbatch_array_files.py --nozband --submit
+Submitting job to process Dirs.txt
+
+sbatch: error: Slurm temporarily unable to accept job, sleeping and retrying
+sbatch: error: Batch job submission failed: Resource temporarily unavailable
+
+```
+Perhaps there is a limit to the number of jobs I can submit, or the first job is utilizing all the resources.  I will have to wait to submit the second one.  (note to self- should be finished by 7 pm)
 ### No Extinction Correction, no zband data
 ```
 cd  ~/research/Virgo/magphysParallel/output-nozband
