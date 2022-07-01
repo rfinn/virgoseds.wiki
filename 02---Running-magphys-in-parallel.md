@@ -70,12 +70,23 @@ scp magphysInput*.dat grawp:research/Virgo/magphysParallel/.
 /home/siena.edu/rfinn/research/Virgo/magphysParallel
 ```
 
-This includes the filter files and the files with photometry:
+This includes two options for the filter files
 * legacyFiltersN.dat
 * legacyFiltersS.dat
+* legacyFiltersN-nozband.dat
+* legacyFiltersS-nozband.dat
+
+ and three options for the with photometry:
+
 * magphysInputN.dat
 * magphysInputN.dat
-* as well as options for different extinction and z-band fitting.
+
+* magphysInputN_legacyExt.dat
+* magphysInputN_legacyExt.dat
+
+* magphysInputN_salimExt.dat
+* magphysInputN_salimExt.dat
+
 
 
 # Setting up individual files for input into magphys
@@ -86,10 +97,62 @@ source $magphys/.magphys_bashrc
 ```
 
 ```
-python ~/github/virgoseds/python/setupLegacyParallel.py 
+python ~/github/virgoseds/python/setupLegacyParallel.py --help
+
+usage: setupLegacyParallel.py [-h] [--ext EXT] [--nozband NOZBAND]
+
+Program to convert phot files from JM to magphys input
+
+optional arguments:
+  -h, --help         show this help message and exit
+  --ext EXT          extinction correction to apply. 0=None; 1=Legacy Survey;
+                     2=Salim/Leroy. The main difference between 1 and 2 is how
+                     the GALEX fluxes are handled. See Leroy+2019 and
+                     Salim+2016 for more details.
+  --nozband NOZBAND  use z-band in sed fits. usually you will not adjust this.
+                     adding option for testing to see if this is the root of
+                     the systematic difference in magphys results between N
+                     and S samples.
 ```
 
-There should now be an output directory with a subfolder for each galaxy.
+## Setting up no extinction correction, using z-band
+
+```
+python ~/github/virgoseds/python/setupLegacyParallel.py 
+
+```
+
+There should now be an *output* directory with a subfolder for each galaxy.
+
+
+## Setting up no extinction correction, don't use z-band
+
+```
+python ~/github/virgoseds/python/setupLegacyParallel.py --nozband
+
+```
+
+There should now be an *output-nozband* directory with a subfolder for each galaxy.
+
+
+## Setting up legacy extinction correction, use z-band
+
+```
+python ~/github/virgoseds/python/setupLegacyParallel.py --ext 1
+
+```
+
+There should now be an *output-legacyExt* directory with a subfolder for each galaxy.
+
+## Setting up S16 extinction correction, use z-band
+
+```
+python ~/github/virgoseds/python/setupLegacyParallel.py --ext 2
+
+```
+
+There should now be an *output-salimExt* directory with a subfolder for each galaxy.
+
 
 # scripts for using slurm's array option
 
