@@ -1,32 +1,91 @@
+# Commit code and pull on grawp
+
+- Commit code on laptop
+- pull code on grawp
+
+```
+cd ~/github/virgoseds
+git pull
+```
+
 # Creating magphys input from John's photometry file
 
+- Going to run magphys on 4 different versions of the files:
+  - no extinction correction
+  - legacy extinction correction
+  - salim extinction correction (mainly differs in treatment of galex fluxes)
+  - no extinction correction, and no z-band data, to see if offset b/w N and S gets better
+
+- Create all the input files on the laptop, and then copy the files to grawp.
+
 ```
-legacy2magphys.py
+python legacy2magphys.py --help
+
+usage: legacy2magphys.py [-h] [--ext EXT]
+
+Program to convert phot files from JM to magphys input
+
+optional arguments:
+  -h, --help  show this help message and exit
+  --ext EXT   extinction correction to apply. 0=None; 1=Legacy Survey;
+              2=Salim/Leroy. The main difference between 1 and 2 is how the
+              GALEX fluxes are handled. See Leroy+2019 and Salim+2016 for more
+              details.
 ```
 
-Going to run magphys on 3 different versions of the files:
-- no extinction correction
-- legacy extinction correction
-- salim extinction correction (mainly differs in treatment of galex fluxes)
+Create input photometry file for no extinction correction:
+```
+%run ~/github/virgoseds/python/legacy2magphys.py
+```
 
+Create input photometry file for Legacy extinction correction:
+```
+%run ~/github/virgoseds/python/legacy2magphys.py --ext 1
+```
 
+Create input photometry file for Salim extinction correction:
+```
+%run ~/github/virgoseds/python/legacy2magphys.py --ext 2
+```
 
-# setting up files
-The data files are in 
+# Copying photometry and filter files to grawp
+- The original files are on the laptop, so they should be copied to grawp
+
+```
+cd ~/research/Virgo/legacy-phot
+scp legacyFilters*.dat grawp:research/Virgo/magphysParallel/.
+```
+
+- The filter files are created by legacy2magphys.py as well (although something might not be working with this anymore).
+- The files, including a version with the z-band fit option set to zero, are on the laptop.
+- These can be copied to grawp:
+
+```
+scp magphysInput*.dat grawp:research/Virgo/magphysParallel/.
+```
+
+- The data files that magphys is using are now on grawp in 
 
 ```
 /home/siena.edu/rfinn/research/Virgo/magphysParallel
 ```
+
 This includes the filter files and the files with photometry:
 * legacyFiltersN.dat
 * legacyFiltersS.dat
 * magphysInputN.dat
 * magphysInputN.dat
+* as well as options for different extinction and z-band fitting.
 
+
+# Setting up individual files for input into magphys
 To set up the files for each individual galaxy:
 ```
 cd ~/research/Virgo/magphysParallel
 source $magphys/.magphys_bashrc
+```
+
+```
 python ~/github/virgoseds/python/setupLegacyParallel.py 
 ```
 
