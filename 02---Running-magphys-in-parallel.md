@@ -49,15 +49,15 @@ Create input photometry file for Salim extinction correction:
 ```
 
 # Copying photometry and filter files to grawp
-- The original files are on the laptop, so they should be copied to grawp
+- The photometry files are created on the laptop, so they should be copied to grawp
 
 ```
 cd ~/research/Virgo/legacy-phot
 scp magphysInput*.dat grawp:research/Virgo/magphysParallel/.
 ```
 
-- The filter files are created by legacy2magphys.py as well (although something might not be working with this anymore).
-- The files, including a version with the z-band fit option set to zero, are on the laptop.
+
+- The filter files, including a version with the z-band fit option set to zero, are on the laptop. (The filter files are also created by legacy2magphys.py as well, but something might not be working with this anymore).
 - These can be copied to grawp:
 
 ```
@@ -65,7 +65,7 @@ scp legacyFilters*.dat grawp:research/Virgo/magphysParallel/.
 
 ```
 
-- The data files that magphys is using are now on grawp in 
+- The data files that we will feed into magphys are now on grawp in 
 
 ```
 /home/siena.edu/rfinn/research/Virgo/magphysParallel
@@ -89,8 +89,11 @@ This includes two options for the filter files
 * magphysInputN_salimExt.dat
 
 
-
 # Setting up individual files for input into magphys
+
+The photometry files that we copied over from the laptop contain the data for all the galaxies in one file.  To run magphys in parallel, we will create a directory for each galaxy, and the directory will contain *observations.dat* and *filters.dat* files that contain the photometry and filter info for each galaxy.
+
+
 To set up the files for each individual galaxy:
 
 ```
@@ -98,7 +101,8 @@ python ~/github/virgoseds/python/setupLegacyParallel.py --help
 
 usage: setupLegacyParallel.py [-h] [--ext EXT] [--nozband]
 
-Program to convert phot files from JM to magphys input
+Program to set up directories for individual galaxies. Can then run magphys in
+parallel using make_sbatch_array_files.py.
 
 optional arguments:
   -h, --help  show this help message and exit
@@ -110,6 +114,7 @@ optional arguments:
               will not adjust this. adding option for testing to see if this
               is the root of the systematic difference in magphys results
               between N and S samples.
+
 
 ```
 
