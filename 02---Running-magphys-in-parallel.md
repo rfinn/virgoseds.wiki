@@ -201,6 +201,7 @@ optional arguments:
 
 So to run for the default configuration of no extinction correction, but using the zband data:
 ```
+cd  ~/research/Virgo/magphysParallel/output
 python ~/github/virgoseds/python/make_sbatch_array_files.py 
 ```
 
@@ -226,21 +227,21 @@ scancel
 
 ### No Extinction Correction, no zband data
 ```
-
+cd  ~/research/Virgo/magphysParallel/output-nozband
 python ~/github/virgoseds/python/make_sbatch_array_files.py --nozband --submit
 
 ```
 
 ### Legacy Extinction Correction with zband data
 ```
-
+cd  ~/research/Virgo/magphysParallel/output-legacyExt
 python ~/github/virgoseds/python/make_sbatch_array_files.py --ext 1 --submit
 
 ```
 
 ### S16 Extinction Correction with zband data
 ```
-
+cd  ~/research/Virgo/magphysParallel/output-salimExt
 python ~/github/virgoseds/python/make_sbatch_array_files.py --ext 2 --submit
 
 ```
