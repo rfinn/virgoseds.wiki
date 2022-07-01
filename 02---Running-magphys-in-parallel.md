@@ -53,7 +53,7 @@ Create input photometry file for Salim extinction correction:
 
 ```
 cd ~/research/Virgo/legacy-phot
-scp legacyFilters*.dat grawp:research/Virgo/magphysParallel/.
+scp magphysInput*.dat grawp:research/Virgo/magphysParallel/.
 ```
 
 - The filter files are created by legacy2magphys.py as well (although something might not be working with this anymore).
@@ -61,7 +61,8 @@ scp legacyFilters*.dat grawp:research/Virgo/magphysParallel/.
 - These can be copied to grawp:
 
 ```
-scp magphysInput*.dat grawp:research/Virgo/magphysParallel/.
+scp legacyFilters*.dat grawp:research/Virgo/magphysParallel/.
+
 ```
 
 - The data files that magphys is using are now on grawp in 
