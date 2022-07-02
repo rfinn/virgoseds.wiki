@@ -35,3 +35,16 @@ Once the run is finished, I run `gatherMagphys.py` again with the `--plot` optio
 ```
 python ~/github/virgoseds/python/gatherMagphys.py --plot --magdir research/Virgo/magphys/magphysParallelGrawp/output-legacy-extinction/
 ```
+
+# Plotting SEDs and PDFs
+
+<div class="alert alert-block alert-info">
+<b>NOTE:</b> This will require matplotlib 3.4
+</div>
+
+
+
+```
+conda install -c conda-forge matplotlib==3.4.2
+```
+
