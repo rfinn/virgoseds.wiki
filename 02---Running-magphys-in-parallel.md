@@ -151,7 +151,7 @@ python ~/github/virgoseds/python/setupLegacyParallel.py --ext 1 --nozband
 
 ```
 
-There should now be an **output-legacyExt** directory with a subfolder for each galaxy.
+There should now be an **output-npzband-legacyExt** directory with a subfolder for each galaxy.
 
 A comparison of the results with and without the z-band show that the systematic offset between N and S (when compared to z0MGS stellar masses) disappears when the z-band data is not used.  Therefore, we are going to have our first set of stellar masses that will be calculated without the z band.
 
@@ -162,7 +162,7 @@ python ~/github/virgoseds/python/setupLegacyParallel.py --ext 2 --nozband
 
 ```
 
-There should now be an **output-salimExt** directory with a subfolder for each galaxy.
+There should now be an **output-nozband-salimExt** directory with a subfolder for each galaxy.
 
 
 # Run magphys using scripts that employ slurm's array option
