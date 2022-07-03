@@ -147,7 +147,7 @@ When finished (40ish seconds), there should now be an **output-nozband** directo
 ### Setting up legacy extinction correction, no z-band
 
 ```
-python ~/github/virgoseds/python/setupLegacyParallel.py --ext 1
+python ~/github/virgoseds/python/setupLegacyParallel.py --ext 1 --nozband
 
 ```
 
@@ -158,7 +158,7 @@ A comparison of the results with and without the z-band show that the systematic
 ### Setting up S16 extinction correction, no z-band
 
 ```
-python ~/github/virgoseds/python/setupLegacyParallel.py --ext 2
+python ~/github/virgoseds/python/setupLegacyParallel.py --ext 2 --nozband
 
 ```
 
