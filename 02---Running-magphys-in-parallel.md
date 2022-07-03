@@ -64,7 +64,6 @@ scp magphysInput*.dat grawp:research/Virgo/magphysParallel/.
 
 ```
 scp legacyFilters*.dat grawp:research/Virgo/magphysParallel/.
-
 ```
 
 - The data files that we will feed into magphys are now on grawp in 
@@ -128,7 +127,6 @@ optional arguments:
 
 ```
 python ~/github/virgoseds/python/setupLegacyParallel.py 
-
 ```
 
 This takes a minute or so to complete.  When finished, there should be an **output** directory with a subfolder for each galaxy.
@@ -138,7 +136,6 @@ This takes a minute or so to complete.  When finished, there should be an **outp
 
 ```
 python ~/github/virgoseds/python/setupLegacyParallel.py --nozband
-
 ```
 
 When finished (40ish seconds), there should now be an **output-nozband** directory with a subfolder for each galaxy.
@@ -148,7 +145,6 @@ When finished (40ish seconds), there should now be an **output-nozband** directo
 
 ```
 python ~/github/virgoseds/python/setupLegacyParallel.py --ext 1 --nozband
-
 ```
 
 There should now be an **output-npzband-legacyExt** directory with a subfolder for each galaxy.
@@ -159,7 +155,6 @@ A comparison of the results with and without the z-band show that the systematic
 
 ```
 python ~/github/virgoseds/python/setupLegacyParallel.py --ext 2 --nozband
-
 ```
 
 There should now be an **output-nozband-salimExt** directory with a subfolder for each galaxy.
@@ -244,20 +239,17 @@ Perhaps there is a limit to the number of jobs I can submit, or the first job is
 ```
 cd  ~/research/Virgo/magphysParallel/output-nozband
 python ~/github/virgoseds/python/make_sbatch_array_files.py --nozband --submit
-
 ```
 
 ### Legacy Extinction Correction without zband data
 ```
 cd  ~/research/Virgo/magphysParallel/output-nozband-legacyExt
 python ~/github/virgoseds/python/make_sbatch_array_files.py --nozband --ext 1 --submit
-
 ```
 
 ### S16 Extinction Correction without zband data
 ```
 cd  ~/research/Virgo/magphysParallel/output-nozband-salimExt
 python ~/github/virgoseds/python/make_sbatch_array_files.py --nozband --ext 2 --submit
-
 ```
 
