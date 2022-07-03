@@ -247,17 +247,17 @@ python ~/github/virgoseds/python/make_sbatch_array_files.py --nozband --submit
 
 ```
 
-### Legacy Extinction Correction with zband data
+### Legacy Extinction Correction without zband data
 ```
 cd  ~/research/Virgo/magphysParallel/output-legacyExt
-python ~/github/virgoseds/python/make_sbatch_array_files.py --ext 1 --submit
+python ~/github/virgoseds/python/make_sbatch_array_files.py --nozband --ext 1 --submit
 
 ```
 
-### S16 Extinction Correction with zband data
+### S16 Extinction Correction without zband data
 ```
 cd  ~/research/Virgo/magphysParallel/output-salimExt
-python ~/github/virgoseds/python/make_sbatch_array_files.py --ext 2 --submit
+python ~/github/virgoseds/python/make_sbatch_array_files.py --nozband --ext 2 --submit
 
 ```
 
