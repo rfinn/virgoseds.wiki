@@ -249,14 +249,14 @@ python ~/github/virgoseds/python/make_sbatch_array_files.py --nozband --submit
 
 ### Legacy Extinction Correction without zband data
 ```
-cd  ~/research/Virgo/magphysParallel/output-legacyExt
+cd  ~/research/Virgo/magphysParallel/output-nozband-legacyExt
 python ~/github/virgoseds/python/make_sbatch_array_files.py --nozband --ext 1 --submit
 
 ```
 
 ### S16 Extinction Correction without zband data
 ```
-cd  ~/research/Virgo/magphysParallel/output-salimExt
+cd  ~/research/Virgo/magphysParallel/output-nozband-salimExt
 python ~/github/virgoseds/python/make_sbatch_array_files.py --nozband --ext 2 --submit
 
 ```
