@@ -144,7 +144,7 @@ python ~/github/virgoseds/python/setupLegacyParallel.py --nozband
 When finished (40ish seconds), there should now be an **output-nozband** directory with a subfolder for each galaxy.
 
 
-### Setting up legacy extinction correction, use z-band
+### Setting up legacy extinction correction, no z-band
 
 ```
 python ~/github/virgoseds/python/setupLegacyParallel.py --ext 1
@@ -153,7 +153,9 @@ python ~/github/virgoseds/python/setupLegacyParallel.py --ext 1
 
 There should now be an **output-legacyExt** directory with a subfolder for each galaxy.
 
-### Setting up S16 extinction correction, use z-band
+A comparison of the results with and without the z-band show that the systematic offset between N and S (when compared to z0MGS stellar masses) disappears when the z-band data is not used.  Therefore, we are going to have our first set of stellar masses that will be calculated without the z band.
+
+### Setting up S16 extinction correction, no z-band
 
 ```
 python ~/github/virgoseds/python/setupLegacyParallel.py --ext 2
