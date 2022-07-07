@@ -51,7 +51,4 @@ make all
 * Computationally, this takes a while.  Therefore, this would be good to run in parallel, with each instance creating a library for one redshift step.
 * This could be a nice task for the array option in slurm.
 * QUESTION: should we use Vcosmic, and not vr?  We want distances?  or do we need the observed redshift to get the correct flux through the filter?  But then the absolute values of mstar and sfr will almost surely be wrong.
-
-# Testing Code
-
-# Issues
+* DECIDED NOT TO DO THIS BECAUSE IT'S MORE WORK RIGHT NOW, AND THE FULL SAMPLE TAKES <4 HRS TO RUN.
