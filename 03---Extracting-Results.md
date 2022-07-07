@@ -35,7 +35,7 @@ Once the run is finished, I run `gatherMagphys.py` again with the `--plot` optio
 
 
 ```
-python ~/github/virgoseds/python/gatherMagphys.py --plot --magdir research/Virgo/magphys/magphysParallelGrawp/output-legacyExt/ --id legacyExt
+python ~/github/virgoseds/python/gatherMagphys.py --plot --magdir research/Virgo/magphys/magphysParallelGrawp/output-nozband-legacyExt/ --id nozband-legacyExt
 ```
 
 # Plotting SEDs and PDFs
