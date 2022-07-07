@@ -9,7 +9,7 @@ rsync -av --exclude '*.lbr' grawp:research/Virgo/magphysParallel/output/* .
 # run script to extract results 
 ```
 python python/gatherMagphys.py --help
-usage: gatherMagphys.py [-h] [--plot] [--magdir MAGDIR]
+usage: gatherMagphys.py [-h] [--plot] [--magdir MAGDIR] [--id ID]
 
 Gather output from magphys.
 
@@ -19,13 +19,15 @@ optional arguments:
                    execution time A LOT!!! Default is false.
   --magdir MAGDIR  directory to grab the magphys results from. the default is
                    HOMEDIR+research/Virgo/maphys/magphysParallelGrawp/output/
+  --id ID          identifier for output table, like nozband or legacyExt or
+                   salimExt
 
 ```
 
 I usually run this a bunch of times while the results are coming in WITHOUT the plot flag.  
 
 ```
-python python/gatherMagphys.py --magdir research/Virgo/magphys/magphysParallelGrawp/output-legacy-extinction/
+python python/gatherMagphys.py --magdir research/Virgo/magphys/magphysParallelGrawp/output-legacyExt/
 ```
 
 # visualizing the results
@@ -33,7 +35,7 @@ Once the run is finished, I run `gatherMagphys.py` again with the `--plot` optio
 
 
 ```
-python ~/github/virgoseds/python/gatherMagphys.py --plot --magdir research/Virgo/magphys/magphysParallelGrawp/output-legacy-extinction/
+python ~/github/virgoseds/python/gatherMagphys.py --plot --magdir research/Virgo/magphys/magphysParallelGrawp/output-legacyExt/ --id legacyExt
 ```
 
 # Plotting SEDs and PDFs
