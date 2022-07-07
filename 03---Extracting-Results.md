@@ -48,3 +48,11 @@ python ~/github/virgoseds/python/gatherMagphys.py --plot --magdir research/Virgo
 conda install -c conda-forge matplotlib==3.4.2
 ```
 
+I have added a function in sedFunctions.magphys_sed.plot_sed_pdfs().  This plots the SED and pdfs on one page, very similar to the idl program included with the magphys tarball.
+
+An example figure (note chisq is unreastically low):
+![VFID0052](https://github.com/rfinn/virgoseds/blob/main/webfigures/VFID0052-magphys-sed-pdfs.png)
+
+
+
+
