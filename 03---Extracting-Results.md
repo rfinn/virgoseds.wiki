@@ -27,13 +27,13 @@ optional arguments:
 I usually run this a bunch of times while the results are coming in WITHOUT the plot flag.  
 
 ```
-python python/gatherMagphys.py --magdir research/Virgo/magphys/magphysParallelGrawp/output-noext/ 
+python ~/github/virgoseds/python/gatherMagphys.py --magdir research/Virgo/magphys/magphysParallelGrawp/output-noext/ 
 ```
 
 or
 
 ```
-python python/gatherMagphys.py --magdir research/Virgo/magphys/magphysParallelGrawp/output-legacyExt/ --id legacyExt
+python ~/github/virgoseds/python/gatherMagphys.py --magdir research/Virgo/magphys/magphysParallelGrawp/output-legacyExt/ --id legacyExt
 ```
 
 # visualizing the results
