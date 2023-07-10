@@ -254,6 +254,8 @@ python ~/github/virgoseds/python/make_sbatch_array_files.py --nozband --ext 2 --
 ```
 
 # Running JM's v3 catalog
+Created new input catalogs and copied them to grawp according to the directions above.
+
 ## Setting up directories
 ```
 cd research/Virgo/magphysParallel/
