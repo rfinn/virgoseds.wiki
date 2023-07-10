@@ -254,6 +254,7 @@ python ~/github/virgoseds/python/make_sbatch_array_files.py --nozband --ext 2 --
 ```
 
 ## Running JM's v3 catalog
+### Setting up directories
 ```
 cd research/Virgo/magphysParallel/
 python ~/github/virgoseds/python/setupLegacyParallel.py
