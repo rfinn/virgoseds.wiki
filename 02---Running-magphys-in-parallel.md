@@ -254,16 +254,16 @@ python ~/github/virgoseds/python/make_sbatch_array_files.py --nozband --ext 2 --
 ```
 
 ## Running JM's v3 catalog
-
-### No Extinction Correction
-
 ```
 cd research/Virgo/magphysParallel/
 python ~/github/virgoseds/python/setupLegacyParallel.py
 python ~/github/virgoseds/python/setupLegacyParallel.py --ext 1
 python ~/github/virgoseds/python/setupLegacyParallel.py --ext 2
 source $magphys/.magphys_bashrc
-python ~/github/virgoseds/python/make_sbatch_array_files.py --help
+```
+### No Extinction Correction
+
+```
 cd output
 python ~/github/virgoseds/python/make_sbatch_array_files.py 
 less JOB_VFIDall.sh 
