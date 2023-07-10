@@ -8,7 +8,7 @@ rsync -av --exclude '*.lbr' grawp:research/Virgo/magphysParallel/output/* .
 ```
 # run script to extract results 
 ```
-python python/gatherMagphys.py --help
+python ~/github/virgoseds/python/gatherMagphys.py --help
 usage: gatherMagphys.py [-h] [--plot] [--magdir MAGDIR] [--id ID]
 
 Gather output from magphys.
@@ -27,7 +27,13 @@ optional arguments:
 I usually run this a bunch of times while the results are coming in WITHOUT the plot flag.  
 
 ```
-python python/gatherMagphys.py --magdir research/Virgo/magphys/magphysParallelGrawp/output-legacyExt/
+python python/gatherMagphys.py --magdir research/Virgo/magphys/magphysParallelGrawp/output-noext/ 
+```
+
+or
+
+```
+python python/gatherMagphys.py --magdir research/Virgo/magphys/magphysParallelGrawp/output-legacyExt/ --id legacyExt
 ```
 
 # visualizing the results
