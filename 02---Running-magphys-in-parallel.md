@@ -275,4 +275,13 @@ less Dirs.txt
 python ~/github/virgoseds/python/make_sbatch_array_files.py --submit
 squeue
 ```
-started at 15:08 pm
+started at 15:08 pm; finished by 19:50 pm
+
+
+## Legacy Extinction
+
+```
+cd /home/siena.edu/rfinn/research/Virgo/magphysParallel/output-legacyExt/
+python ~/github/virgoseds/python/make_sbatch_array_files.py --ext 1 --submit
+
+```
