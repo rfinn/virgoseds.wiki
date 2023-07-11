@@ -30,10 +30,15 @@ I usually run this a bunch of times while the results are coming in WITHOUT the 
 python ~/github/virgoseds/python/gatherMagphys.py --magdir research/Virgo/magphys/magphysParallelGrawp/output-noext/ 
 ```
 
-or
+For Legacy Extinction
 
 ```
 python ~/github/virgoseds/python/gatherMagphys.py --magdir research/Virgo/magphys/magphysParallelGrawp/output-legacyExt/ --id legacyExt
+```
+
+For Salim Extinction
+```
+python ~/github/virgoseds/python/gatherMagphys.py --magdir research/Virgo/magphys/magphysParallelGrawp/output-salimExt/ --id salimExt
 ```
 
 # visualizing the results
