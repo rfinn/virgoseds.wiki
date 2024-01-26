@@ -279,9 +279,22 @@ started at 15:08 pm; finished by 19:50 pm
 
 
 ## Legacy Extinction
-
 ```
 cd /home/siena.edu/rfinn/research/Virgo/magphysParallel/output-legacyExt/
 python ~/github/virgoseds/python/make_sbatch_array_files.py --ext 1 --submit
 
 ```
+
+## Legacy Extinction with no z-band
+
+In Jan 2024, I am running JM's v3 catalog again, but w/out the z-band photometry.
+This is the one that we will use moving forward b/c there is apparently a problem with the z-band photometry in the dr9 data, where a new sky subtraction method is overestimating the sky and removing some of the outer flux in large, extended galaxies.
+
+```
+cd /home/siena.edu/rfinn/research/Virgo/magphysParallel/output-nozband-legacyExt/
+python ~/github/virgoseds/python/make_sbatch_array_files.py --ext 1 --nozband --submit
+```
+
+Started job running on 26-Jan-2024 at 11:21 EST.
+
+
