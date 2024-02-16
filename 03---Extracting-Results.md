@@ -32,13 +32,18 @@ I usually run this a bunch of times while the results are coming in WITHOUT the 
 python ~/github/virgoseds/python/gatherMagphys.py --magdir research/Virgo/magphys/magphysParallelGrawp/output-noext/ 
 ```
 
-For Legacy Extinction
+### For Legacy Extinction
 
 ```
 python ~/github/virgoseds/python/gatherMagphys.py --magdir research/Virgo/magphys/magphysParallelGrawp/output-legacyExt/ --id legacyExt
 ```
 
-For Salim Extinction
+### For Legacy Extinction with no z-band:
+```
+python ~/github/virgoseds/python/gatherMagphys.py --magdir research/Virgo/magphys/magphysParallelGrawp/output-nozband-legacyExt/ --id nozband_legacyExt
+```
+
+### For Salim Extinction
 ```
 python ~/github/virgoseds/python/gatherMagphys.py --magdir research/Virgo/magphys/magphysParallelGrawp/output-salimExt/ --id salimExt
 ```
