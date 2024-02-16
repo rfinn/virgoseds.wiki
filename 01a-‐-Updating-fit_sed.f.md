@@ -152,3 +152,20 @@ make: *** [Makefile:32: all] Error 2
 I don't remember seeing these error messages before.
 
 All of the .o files are in place, so maybe I can ignore this?
+
+# Testing One Galaxy
+Running magphys on one galaxy to see what happens.  If this looks ok (similar results to prior run), then I will launch the full sample.
+```
+ls 0875/
+0875.fit  filters.dat                 observations.dat               zlibs.dat
+0875.sed  infrared_dce08_z0.0064.lbr  starformhist_cb07_z0.0064.lbr
+```
+
+The program will look for prior results, so I need to remove the previous output:
+```
+rfinn@grawp:~/research/Virgo/magphysParallel/output-legacyExt> rm 0875/*.lbr
+rfinn@grawp:~/research/Virgo/magphysParallel/output-legacyExt> rm 0875/*.fit
+rfinn@grawp:~/research/Virgo/magphysParallel/output-legacyExt> rm 0875/*.sed
+rfinn@grawp:~/research/Virgo/magphysParallel/output-legacyExt> python /home/siena.edu/rfinn/github/virgoseds/python/run1magphys.py 0875
+
+```
