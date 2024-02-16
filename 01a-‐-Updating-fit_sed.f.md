@@ -167,5 +167,6 @@ rfinn@grawp:~/research/Virgo/magphysParallel/output-legacyExt> rm 0875/*.lbr
 rfinn@grawp:~/research/Virgo/magphysParallel/output-legacyExt> rm 0875/*.fit
 rfinn@grawp:~/research/Virgo/magphysParallel/output-legacyExt> rm 0875/*.sed
 rfinn@grawp:~/research/Virgo/magphysParallel/output-legacyExt> python /home/siena.edu/rfinn/github/virgoseds/python/run1magphys.py 0875
-
 ```
+
+Results are the same as for the previous run, so this seems to be operating ok!
