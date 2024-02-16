@@ -2,6 +2,8 @@
 On grawp
 ```
 cd software/magphysCB07-BC03libs/
+module load gnu9
+module load Python3
 ```
 From Elisabete da Cunha
 
