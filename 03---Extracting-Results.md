@@ -74,5 +74,15 @@ An example figure (note chisq is unreastically low):
 ![VFID0052](https://github.com/rfinn/virgoseds/blob/main/webfigures/VFID0052-magphys-sed-pdfs.png)
 
 
+# Stats for V3b catalog
 
+Output from `gatherMagphys.py`
+
+```
+max directory =  6779
+number processed =  6485
+```
+This indicates that `6485/6780 = 0.95649' or 95.6% of the sample has results from magphys.
+
+In topcat, the stats on the `magphysFlag` column lists a mean of 0.95649, which is the same result (as it should be!).
 
