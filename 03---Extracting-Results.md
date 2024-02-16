@@ -23,7 +23,7 @@ optional arguments:
                    salimExt
 
 ```
-This creates a magphys file with the current date in the vf_v2 directory.  This can then be integrated into the readtablesv2.py program.
+This creates a magphys file with the current date in the vf_v2 directory.  This can then be integrated into the `readtablesv2.py` program.
 
 
 I usually run this a bunch of times while the results are coming in WITHOUT the plot flag.  
