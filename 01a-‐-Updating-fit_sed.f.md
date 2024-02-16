@@ -149,4 +149,6 @@ make: *** [Makefile:32: all] Error 2
 
 ```
 
+I don't remember seeing these error messages before.
+
 All of the .o files are in place, so maybe I can ignore this?
