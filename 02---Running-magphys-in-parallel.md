@@ -321,6 +321,10 @@ python ~/github/virgoseds/python/build_magphys_index.py
 cd ../output-nozband-legacyExt/
 python ~/github/virgoseds/python/build_magphys_index.py 
 cd ..
+```
+
+Then sync the files to fitsxfr.siena.edu
+```
 rsync -avz --exclude="*.lbr" --exclude="job.out.*" output-legacyExt fitsxfr.siena.edu:/var/www/html/fits/magphys/.
 rsync -avz --exclude="*.lbr" --exclude="job.out.*" output-nozband-legacyExt fitsxfr.siena.edu:/var/www/html/fits/magphys/.
 ```
