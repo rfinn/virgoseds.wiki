@@ -300,17 +300,18 @@ Started job running on 26-Jan-2024 at 11:21 EST.
 # Plotting Results
 I have code to plot the pdfs for each galaxy.  I decided to separate this from the part that is running magphys, but they could probably be merged.
 
-
+Run this on grawp from the directory that contains a subdirectory for each galaxy.  For example:
 ```
 cd /home/siena.edu/rfinn/research/Virgo/magphysParallel/output-nozband-legacyExt/
 python ~/github/virgoseds/python/make_sbatch_array_plotpdfs.py --ext 1 --nozband --submit
 ```
 
 ```
+cd /home/siena.edu/rfinn/research/Virgo/magphysParallel/output-legacyExt/
 python ~/github/virgoseds/python/make_sbatch_array_plotpdfs.py --ext 1 --submit
 ```
 
-### On the Virgo vms
+### Build html index on the virgo vms
 
 I build the index.html pages and transfer the files from `virgo`.
 ```
