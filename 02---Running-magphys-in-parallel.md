@@ -297,4 +297,29 @@ python ~/github/virgoseds/python/make_sbatch_array_files.py --ext 1 --nozband --
 
 Started job running on 26-Jan-2024 at 11:21 EST.
 
+# Plotting Results
+I have code to plot the pdfs for each galaxy.  I decided to separate this from the part that is running magphys, but they could probably be merged.
 
+
+```
+cd /home/siena.edu/rfinn/research/Virgo/magphysParallel/output-nozband-legacyExt/
+python ~/github/virgoseds/python/make_sbatch_array_plotpdfs.py --ext 1 --nozband --submit
+```
+
+```
+python ~/github/virgoseds/python/make_sbatch_array_plotpdfs.py --ext 1 --submit
+```
+
+### On the Virgo vms
+
+I build the index.html pages and transfer the files from `virgo`.
+```
+cd /mnt/qnap_home/rfinn/research/Virgo/magphysParallel/
+cd output-legacyExt/
+python ~/github/virgoseds/python/build_magphys_index.py 
+cd ../output-nozband-legacyExt/
+python ~/github/virgoseds/python/build_magphys_index.py 
+cd ..
+rsync -avz --exclude="*.lbr" --exclude="job.out.*" output-legacyExt fitsxfr.siena.edu:/var/www/html/fits/magphys/.
+rsync -avz --exclude="*.lbr" --exclude="job.out.*" output-nozband-legacyExt fitsxfr.siena.edu:/var/www/html/fits/magphys/.
+```
