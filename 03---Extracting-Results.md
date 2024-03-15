@@ -86,3 +86,6 @@ This indicates that `6485/6780 = 0.95649' or 95.6% of the sample has results fro
 
 In topcat, the stats on the `magphysFlag` column lists a mean of 0.95649, which is the same result (as it should be!).
 
+# Building Webpages
+
+*Add notes here*
