@@ -1,3 +1,8 @@
+# Notes
+* running again 2022-Mar-24 after 
+  * adding a floor the the photometric errors of 2% in g,r,z and 5% in [FUV,NUV,W1-W4].
+  * fixing an indexing issue with extinction corrections
+
 # Commit code and pull on grawp
 
 - Commit code on laptop
