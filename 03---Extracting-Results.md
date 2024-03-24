@@ -23,7 +23,7 @@ optional arguments:
                    salimExt
 
 ```
-This creates a magphys file with the current date in the vf_v2 directory.  This can then be integrated into the `readtablesv2.py` program.
+This creates a magphys file with the current date in the vf_v2 directory.  The `write_subtables_v2.py` should be updated to include the most recent files.  The program will merge the N and S catalogs, using the z-band data in the S but not in the N.  The output `vf_v2_magphys_legacyExt_mergedNS.fits` can then be integrated into the `readtablesv2.py` program.
 
 
 I usually run this a bunch of times while the results are coming in WITHOUT the plot flag.  
