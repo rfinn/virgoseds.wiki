@@ -1,7 +1,11 @@
 # Notes
-* running again 2022-Mar-24 after 
+* running again 2024-Mar-24 after 
   * adding a floor the the photometric errors of 2% in g,r,z and 5% in [FUV,NUV,W1-W4].
   * fixing an indexing issue with extinction corrections
+* running again 2024-Apr-24 after
+  * increasing floor in photometric errors to 10% in g,r,z and 13% in galex and wise
+  * also had an indexing error when parsing the percentile lines, so that I was calling the median plus 1 sigma
+
 
 # Commit code and pull on grawp
 
