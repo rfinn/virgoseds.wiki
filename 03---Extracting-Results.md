@@ -1,5 +1,6 @@
-# rsync results from grawp
+# rsync results from grawp to linux laptop
 
+On laptop
 ```
 cd research/Virgo/magphys/magphysParallelGrawp/
 mkdir output-"variation" # e.g. legacy-extinction
