@@ -338,7 +338,12 @@ cd ../output-nozband-legacyExt/
 python ~/github/virgoseds/python/build_magphys_index.py 
 cd ..
 ```
-I transfer the files from `virgo`, using rsync to sync the files to fitsxfr.siena.edu
+I transfer the files from `draco`, 
+```
+cd /mnt/qnap_home/rfinn/research/Virgo/magphysParallel
+```
+
+Then use `rsync` to sync the files to fitsxfr.siena.edu
 ```
 rsync -avz --exclude="*.lbr" --exclude="job.out.*" output-legacyExt fitsxfr.siena.edu:/var/www/html/fits/magphys/.
 rsync -avz --exclude="*.lbr" --exclude="job.out.*" output-nozband-legacyExt fitsxfr.siena.edu:/var/www/html/fits/magphys/.
