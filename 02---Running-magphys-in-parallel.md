@@ -329,7 +329,7 @@ python ~/github/virgoseds/python/make_sbatch_array_plotpdfs.py --ext 1 --submit
 
 ### Build html index on the virgo vms
 
-I build the index.html pages and transfer the files from `virgo`.
+I build the index.html pages on grawp.  
 ```
 cd /mnt/qnap_home/rfinn/research/Virgo/magphysParallel/
 cd output-legacyExt/
@@ -338,8 +338,7 @@ cd ../output-nozband-legacyExt/
 python ~/github/virgoseds/python/build_magphys_index.py 
 cd ..
 ```
-
-Then sync the files to fitsxfr.siena.edu
+I transfer the files from `virgo`, using rsync to sync the files to fitsxfr.siena.edu
 ```
 rsync -avz --exclude="*.lbr" --exclude="job.out.*" output-legacyExt fitsxfr.siena.edu:/var/www/html/fits/magphys/.
 rsync -avz --exclude="*.lbr" --exclude="job.out.*" output-nozband-legacyExt fitsxfr.siena.edu:/var/www/html/fits/magphys/.
