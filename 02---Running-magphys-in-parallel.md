@@ -121,10 +121,11 @@ We will then use this program to set up the individual directories:
 ```
 python ~/github/virgoseds/python/setupLegacyParallel.py --help
 
-usage: setupLegacyParallel.py [-h] [--ext EXT] [--nozband] [--nogalex]
+usage: make_sbatch_array_files.py [-h] [--ext EXT] [--nozband] [--nogalex] [--submit]
 
-Program to set up directories for individual galaxies. Can then run magphys in parallel using make_sbatch_array_files.py. Run this
-from ~/research/Virgo/magphysParallel on grawp
+Program to create bash script to run magphys in parallel. This uses the array option in slurm so that the processes are associated
+with the same process id, rather than submitting a bunch of individual jobs. The script can be submitted by setting the --submit
+flag.
 
 optional arguments:
   -h, --help  show this help message and exit
@@ -134,6 +135,9 @@ optional arguments:
               if this is the root of the systematic difference in magphys results between N and S samples.
   --nogalex   do not use galex data. Default is false. If this is set, the galex errors will be set to very large values so that
               they will not affect the fit but they will be passed through for comparison with the best-fit model.
+  --submit    Set this option to submit the script to slurm. Default is false. You can check output JOB_{scriptid}.sh. If
+              everything looks good, then add submit flag.
+
 ```
 
 ### Setting up no extinction correction, using z-band
