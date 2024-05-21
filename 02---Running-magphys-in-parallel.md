@@ -121,22 +121,19 @@ We will then use this program to set up the individual directories:
 ```
 python ~/github/virgoseds/python/setupLegacyParallel.py --help
 
-usage: setupLegacyParallel.py [-h] [--ext EXT] [--nozband]
+usage: setupLegacyParallel.py [-h] [--ext EXT] [--nozband] [--nogalex]
 
-Program to set up directories for individual galaxies. Can then run magphys in
-parallel using make_sbatch_array_files.py. Run this from
-~/research/Virgo/magphysParallel on grawp
+Program to set up directories for individual galaxies. Can then run magphys in parallel using make_sbatch_array_files.py. Run this
+from ~/research/Virgo/magphysParallel on grawp
 
 optional arguments:
   -h, --help  show this help message and exit
-  --ext EXT   extinction correction to apply. 0=None; 1=Legacy Survey;
-              2=Salim/Leroy. Default is zero. The main difference between 1
-              and 2 is how the GALEX fluxes are handled. See Leroy+2019 and
-              Salim+2016 for more details.
-  --nozband   do not use z-band in sed fits. Default is false. usually you
-              will not adjust this. adding option for testing to see if this
-              is the root of the systematic difference in magphys results
-              between N and S samples.
+  --ext EXT   extinction correction to apply. 0=None; 1=Legacy Survey; 2=Salim/Leroy. Default is zero. The main difference between
+              1 and 2 is how the GALEX fluxes are handled. See Leroy+2019 and Salim+2016 for more details.
+  --nozband   do not use z-band in sed fits. Default is false. usually you will not adjust this. adding option for testing to see
+              if this is the root of the systematic difference in magphys results between N and S samples.
+  --nogalex   do not use galex data. Default is false. If this is set, the galex errors will be set to very large values so that
+              they will not affect the fit but they will be passed through for comparison with the best-fit model.
 ```
 
 ### Setting up no extinction correction, using z-band
@@ -175,6 +172,17 @@ python ~/github/virgoseds/python/setupLegacyParallel.py --ext 2 --nozband
 
 There should now be an **output-nozband-salimExt** directory with a subfolder for each galaxy.
 
+
+### Legacy extinction, no galex
+
+```
+python ~/github/virgoseds/python/setupLegacyParallel.py --ext 1 --nozband --nogalex
+```
+
+```
+python ~/github/virgoseds/python/setupLegacyParallel.py --ext 1  --nogalex
+
+```
 
 # Run magphys using scripts that employ slurm's array option
 
