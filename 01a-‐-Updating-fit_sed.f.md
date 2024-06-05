@@ -27,6 +27,8 @@ a_min=7. with a_min= 3.
 # Compiling new code
 
 ```
+module purge
+module load gnu9
 rm *.o
 make all
 ```
